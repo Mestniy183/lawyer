@@ -1,0 +1,12 @@
+@import 'normalize.css';
+@import 'font.css';
+@import 'variable.css';
+@import 'base.css';
+@import 'block/header.css';
+@import 'block/hero.css';
+@import 'block/servises.css';
+@import 'block/info.css';
+@import 'block/legals.css';
+@import 'block/reviews.css';
+@import 'block/materials.css';
+@import 'block/footer.css';

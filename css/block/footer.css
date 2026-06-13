@@ -1,0 +1,177 @@
+.footer {
+    background: #222;
+    padding: 80px 0 0;
+    background: #222;
+}
+
+.footer__header {
+    padding-bottom: 48px;
+    border-bottom: 1px solid #8c8c8c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 48px;
+}
+
+.footer__logo {}
+
+.footer__title-wrapper {}
+
+.footer__title {
+    font-weight: 900;
+    font-size: 28px;
+    text-transform: uppercase;
+    color: #4f8ff0;
+}
+
+.footer__subtitle {
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 150%;
+    text-transform: lowercase;
+    color: #fff;
+}
+
+.footer__header-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    text-transform: lowercase;
+    color: #f8f5f4;
+    max-width: 862px;
+}
+
+.footer__wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.footer__box {
+    max-width: 424px;
+}
+
+.footer__items-address {
+    display: flex;
+    gap: 24px;
+    flex-direction: column;
+}
+
+.footer__item {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.footer__item-icon {}
+
+.footer__item-contact {}
+
+.footer__item-text {
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #8c8c8c;
+}
+
+.footer__item-address, .footer__item-link {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 150%;
+    color: #fff;
+}
+
+.footer__item-link {}
+
+.footer__item-email {}
+
+.footer__list {}
+
+.footer__list-item {
+    margin-bottom: 16px;
+}
+
+.footer__list-link {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 120%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+}
+
+.footer__list-link:hover {
+    color: #4f8ff0;
+}
+
+.footer__box-info {
+
+}
+
+.footer__box-person {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.footer__box-img {
+    border-radius: 100px;
+    width: 65px;
+    height: 65px;
+}
+
+.footer__box-title {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    color: #fff;
+}
+
+.footer__box-subtitle {
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 120%;
+    color: #fff;
+}
+
+.footer__box-text {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 150%;
+    color: #fff;
+    margin-bottom: 24px;
+}
+
+.footer__box-btn {
+    border: 2px solid #4f8ff0;
+    padding: 16px 24px;
+    background: #4f8ff0;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 120%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #fff;
+}
+
+.footer__bottom {
+    background: #181818;
+    padding: 16px 0;
+}
+
+.footer__bottom-wrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__copyright, .footer__politic {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 120%;
+    color: #fff;
+}
+
+
+    

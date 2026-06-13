@@ -1,0 +1,88 @@
+.header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+}
+
+.container {}
+
+.header__wrapper {}
+
+.header__top {
+    padding: 16px 0;
+    background: #010101;
+}
+
+.header__address {
+    display: flex;
+    gap: 30px;
+}
+
+.header__address-link {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 127%;
+    color: #fff;
+    display: flex;
+    gap: 8px;
+    white-space: nowrap;
+    align-items: center;
+
+}
+
+.header__btn {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 150%;
+    color: #4f8ff0;
+}
+
+.header__top-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header__bottom {
+    padding: 22px 0 28px;
+    background: rgba(1, 1, 1, 0.76);
+}
+
+.header__logo {}
+
+.header__title {
+    font-weight: 900;
+    font-size: 28px;
+    text-transform: uppercase;
+    color: #4f8ff0;
+}
+
+.header__subtitle {
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 150%;
+    text-transform: lowercase;
+    color: #fff;
+}
+
+.header__nav {}
+
+.header__items {
+    display: flex;
+    gap: 32px;
+}
+
+.header__item {}
+
+.header__bottom-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__item-link {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 120%;
+    text-align: center;
+    color: #fff;
+}
