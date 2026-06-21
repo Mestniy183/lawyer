@@ -1,7 +1,6 @@
 .info {}
 
 .info__wrapper {
-    padding: 85px 0 80px;
     display: flex;
     gap: 64px;
     justify-content: space-between;
@@ -62,6 +61,16 @@ text-align: center;
 color: #222;
 }
 
-.info__box-right {}
+
 
 .info__img {}
+
+@media(max-width: 1024px) {
+    .info__box-right {
+        display: none;
+    }
+
+    .info__box-left {
+        max-width: none;
+    }
+}

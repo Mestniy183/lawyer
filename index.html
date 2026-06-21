@@ -6,6 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Правозащитник</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
     <link rel="stylesheet" href="css/index.css">
 </head>
 
@@ -72,6 +73,12 @@
                                 </li>
                             </ul>
                         </nav>
+
+                        <button class="burger">
+                            <span class="burger__line"></span>
+                            <span class="burger__line"></span>
+                            <span class="burger__line"></span>
+                        </button>
                     </div>
                 </div>
             </div>
@@ -103,7 +110,7 @@
             </div>
         </section>
 
-        <section class="services">
+        <section class="services section-offset">
             <div class="container">
                 <div class="services__wrapper">
                     <h2 class="services__title section-title">наши услуги</h2>
@@ -113,272 +120,279 @@
                         Ipsum используют потому, что тот обеспечивает более или менее стандартное заполнение шаблона
                     </p>
 
-                    <ul class="services__items">
-                        <li class="services__item">
-                            <div class="services__item-wrapper">
-                                <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                    <div class="swiper services-swiper">
+                        <ul class="services__items swiper-wrapper">
+                            <li class="services__item swiper-slide">
+                                <div class="services__item-wrapper">
+                                    <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
-                                <h3 class="services__item-title">
-                                    Банкротство физических лиц
-                                </h3>
+                                    <h3 class="services__item-title">
+                                        Банкротство физических лиц
+                                    </h3>
 
-                                <p class="services__item-description">
-                                    Процедуру банкротства физических лиц в России регулирует закон «О несостоятельности
-                                    (банкротстве)».
-                                </p>
+                                    <p class="services__item-description">
+                                        Процедуру банкротства физических лиц в России регулирует закон «О
+                                        несостоятельности
+                                        (банкротстве)».
+                                    </p>
 
-                                <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_77" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_77)" />
-                                    <mask id="path-3-inside-2_40438_77" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_77)" />
-                                    <mask id="path-5-inside-3_40438_77" fill="white">
-                                        <path d="M0 175H35V210H0V175Z" />
-                                    </mask>
-                                    <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_77)" />
-                                    <mask id="path-7-inside-4_40438_77" fill="white">
-                                        <path d="M337 175H372V210H337V175Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_77)" />
-                                </svg>
-                            </div>
-                        </li>
-                        <li class="services__item">
-                            <div class="services__item-wrapper">
-                                <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_77" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_77)" />
+                                        <mask id="path-3-inside-2_40438_77" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_77)" />
+                                        <mask id="path-5-inside-3_40438_77" fill="white">
+                                            <path d="M0 175H35V210H0V175Z" />
+                                        </mask>
+                                        <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_77)" />
+                                        <mask id="path-7-inside-4_40438_77" fill="white">
+                                            <path d="M337 175H372V210H337V175Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_77)" />
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="services__item swiper-slide">
+                                <div class="services__item-wrapper">
+                                    <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
-                                <h3 class="services__item-title">
-                                    Сопровождение сделок
-                                </h3>
+                                    <h3 class="services__item-title">
+                                        Сопровождение сделок
+                                    </h3>
 
-                                <p class="services__item-description">
-                                    Инициирование, оформление, осуществление сделки и достижение результата — это именно
-                                    то, чем мы занимаемся каждый день.
-                                </p>
+                                    <p class="services__item-description">
+                                        Инициирование, оформление, осуществление сделки и достижение результата — это
+                                        именно
+                                        то, чем мы занимаемся каждый день.
+                                    </p>
 
-                                <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_77" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_77)" />
-                                    <mask id="path-3-inside-2_40438_77" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_77)" />
-                                    <mask id="path-5-inside-3_40438_77" fill="white">
-                                        <path d="M0 175H35V210H0V175Z" />
-                                    </mask>
-                                    <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_77)" />
-                                    <mask id="path-7-inside-4_40438_77" fill="white">
-                                        <path d="M337 175H372V210H337V175Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_77)" />
-                                </svg>
-                            </div>
-                        </li>
-                        <li class="services__item">
-                            <div class="services__item-wrapper">
-                                <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_77" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_77)" />
+                                        <mask id="path-3-inside-2_40438_77" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_77)" />
+                                        <mask id="path-5-inside-3_40438_77" fill="white">
+                                            <path d="M0 175H35V210H0V175Z" />
+                                        </mask>
+                                        <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_77)" />
+                                        <mask id="path-7-inside-4_40438_77" fill="white">
+                                            <path d="M337 175H372V210H337V175Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_77)" />
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="services__item swiper-slide">
+                                <div class="services__item-wrapper">
+                                    <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
-                                <h3 class="services__item-title">
-                                    Корпаративные споры
-                                </h3>
+                                    <h3 class="services__item-title">
+                                        Корпаративные споры
+                                    </h3>
 
-                                <p class="services__item-description">
-                                    Корпоративные споры – споры, связанные с созданием юрлица, управлением или участием
-                                    в нем
-                                </p>
+                                    <p class="services__item-description">
+                                        Корпоративные споры – споры, связанные с созданием юрлица, управлением или
+                                        участием
+                                        в нем
+                                    </p>
 
-                                <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_77" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_77)" />
-                                    <mask id="path-3-inside-2_40438_77" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_77)" />
-                                    <mask id="path-5-inside-3_40438_77" fill="white">
-                                        <path d="M0 175H35V210H0V175Z" />
-                                    </mask>
-                                    <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_77)" />
-                                    <mask id="path-7-inside-4_40438_77" fill="white">
-                                        <path d="M337 175H372V210H337V175Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_77)" />
-                                </svg>
-                            </div>
-                        </li>
-                        <li class="services__item">
-                            <div class="services__item-wrapper">
-                                <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_77" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_77)" />
+                                        <mask id="path-3-inside-2_40438_77" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_77)" />
+                                        <mask id="path-5-inside-3_40438_77" fill="white">
+                                            <path d="M0 175H35V210H0V175Z" />
+                                        </mask>
+                                        <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_77)" />
+                                        <mask id="path-7-inside-4_40438_77" fill="white">
+                                            <path d="M337 175H372V210H337V175Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_77)" />
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="services__item swiper-slide">
+                                <div class="services__item-wrapper">
+                                    <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
-                                <h3 class="services__item-title">
-                                    Недвижимость и строительство
-                                </h3>
+                                    <h3 class="services__item-title">
+                                        Недвижимость и строительство
+                                    </h3>
 
-                                <p class="services__item-description">
-                                    Консультируем по различным вопросам в области недвижимости, включая
-                                    градостроительное регулирование, земельные отношения
-                                </p>
+                                    <p class="services__item-description">
+                                        Консультируем по различным вопросам в области недвижимости, включая
+                                        градостроительное регулирование, земельные отношения
+                                    </p>
 
-                                <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_77" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_77)" />
-                                    <mask id="path-3-inside-2_40438_77" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_77)" />
-                                    <mask id="path-5-inside-3_40438_77" fill="white">
-                                        <path d="M0 175H35V210H0V175Z" />
-                                    </mask>
-                                    <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_77)" />
-                                    <mask id="path-7-inside-4_40438_77" fill="white">
-                                        <path d="M337 175H372V210H337V175Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_77)" />
-                                </svg>
-                            </div>
-                        </li>
-                        <li class="services__item">
-                            <div class="services__item-wrapper">
-                                <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_77" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_77)" />
+                                        <mask id="path-3-inside-2_40438_77" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_77)" />
+                                        <mask id="path-5-inside-3_40438_77" fill="white">
+                                            <path d="M0 175H35V210H0V175Z" />
+                                        </mask>
+                                        <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_77)" />
+                                        <mask id="path-7-inside-4_40438_77" fill="white">
+                                            <path d="M337 175H372V210H337V175Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_77)" />
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="services__item swiper-slide">
+                                <div class="services__item-wrapper">
+                                    <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
-                                <h3 class="services__item-title">
-                                    Возврат страховых премий
-                                </h3>
+                                    <h3 class="services__item-title">
+                                        Возврат страховых премий
+                                    </h3>
 
-                                <p class="services__item-description">
-                                    Для возврата страховой премии нужно подготовить следующий пакет документов: паспорт
-                                    страхователя; оригинал страхового полиса
-                                </p>
+                                    <p class="services__item-description">
+                                        Для возврата страховой премии нужно подготовить следующий пакет документов:
+                                        паспорт
+                                        страхователя; оригинал страхового полиса
+                                    </p>
 
-                                <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_77" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_77)" />
-                                    <mask id="path-3-inside-2_40438_77" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_77)" />
-                                    <mask id="path-5-inside-3_40438_77" fill="white">
-                                        <path d="M0 175H35V210H0V175Z" />
-                                    </mask>
-                                    <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_77)" />
-                                    <mask id="path-7-inside-4_40438_77" fill="white">
-                                        <path d="M337 175H372V210H337V175Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_77)" />
-                                </svg>
-                            </div>
-                        </li>
-                        <li class="services__item">
-                            <div class="services__item-wrapper">
-                                <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <path
-                                        d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_77" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_77)" />
+                                        <mask id="path-3-inside-2_40438_77" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_77)" />
+                                        <mask id="path-5-inside-3_40438_77" fill="white">
+                                            <path d="M0 175H35V210H0V175Z" />
+                                        </mask>
+                                        <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_77)" />
+                                        <mask id="path-7-inside-4_40438_77" fill="white">
+                                            <path d="M337 175H372V210H337V175Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_77)" />
+                                    </svg>
+                                </div>
+                            </li>
+                            <li class="services__item swiper-slide">
+                                <div class="services__item-wrapper">
+                                    <svg class="services__item-icon" width="35" height="35" viewBox="0 0 35 35"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M29.1665 5.83329V23.3333H11.6665V5.83329H29.1665ZM29.1665 2.91663H11.6665C10.0623 2.91663 8.74984 4.22913 8.74984 5.83329V23.3333C8.74984 24.9375 10.0623 26.25 11.6665 26.25H29.1665C30.7707 26.25 32.0832 24.9375 32.0832 23.3333V5.83329C32.0832 4.22913 30.7707 2.91663 29.1665 2.91663ZM18.1853 20.4166L13.1248 15.3125L15.1665 13.2562L18.1853 16.2895L25.6665 8.74996L27.7082 10.8062L18.1853 20.4166ZM5.83317 8.74996H2.9165V29.1666C2.9165 30.7708 4.229 32.0833 5.83317 32.0833H26.2498V29.1666H5.83317V8.74996Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
-                                <h3 class="services__item-title">
-                                    Налоговое право и споры
-                                </h3>
+                                    <h3 class="services__item-title">
+                                        Налоговое право и споры
+                                    </h3>
 
-                                <p class="services__item-description">
-                                    Сопровождение налоговых проверок на любой стадии, анализ и подготовка документов,
-                                    защита при налоговых спорах.
-                                </p>
+                                    <p class="services__item-description">
+                                        Сопровождение налоговых проверок на любой стадии, анализ и подготовка
+                                        документов,
+                                        защита при налоговых спорах.
+                                    </p>
 
-                                <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_77" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_77)" />
-                                    <mask id="path-3-inside-2_40438_77" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_77)" />
-                                    <mask id="path-5-inside-3_40438_77" fill="white">
-                                        <path d="M0 175H35V210H0V175Z" />
-                                    </mask>
-                                    <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_77)" />
-                                    <mask id="path-7-inside-4_40438_77" fill="white">
-                                        <path d="M337 175H372V210H337V175Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_77)" />
-                                </svg>
-                            </div>
-                        </li>
-                    </ul>
+                                    <svg class="services__item-border" width="372" height="210" viewBox="0 0 372 210"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_77" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_77)" />
+                                        <mask id="path-3-inside-2_40438_77" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_77)" />
+                                        <mask id="path-5-inside-3_40438_77" fill="white">
+                                            <path d="M0 175H35V210H0V175Z" />
+                                        </mask>
+                                        <path d="M0 210H-1V211H0V210ZM35 209H0V211H35V209ZM1 210V175H-1V210H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_77)" />
+                                        <mask id="path-7-inside-4_40438_77" fill="white">
+                                            <path d="M337 175H372V210H337V175Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 210V211H373V210H372ZM371 175V210H373V175H371ZM372 209H337V211H372V209Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_77)" />
+                                    </svg>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
                     <button class="services__btn">все услуги</button>
                 </div>
 
@@ -386,7 +400,7 @@
             </div>
         </section>
 
-        <section class="info">
+        <section class="info section-offset">
             <div class="container">
                 <div class="info__wrapper">
                     <div class="info__box-left">
@@ -425,7 +439,7 @@
             </div>
         </section>
 
-        <section class="legals">
+        <section class="legals section-offset">
             <div class="container">
                 <h2 class="legals__title section-title">наши юристы</h2>
                 <p class="legals__text">
@@ -433,286 +447,360 @@
                     Ipsum используют потому, что тот обеспечивает более или менее стандартное заполнение шаблона
                 </p>
 
+                <div class="swiper legals-swiper">
+                    <ul class="legals__items swiper-wrapper">
+                        <li class="legals__item swiper-slide">
+                            <img class="legals__img" src="images/legals/Gorynova.jpg" alt="Горюнова">
+                            <div class="legals__box">
 
-                <ul class="legals__items">
-                    <li class="legals__item">
-                        <img class="legals__img" src="images/legals/Gorynova.jpg" alt="Горюнова">
-                        <div class="legals__box">
 
-
-                            <h3 class="legals__item-title">
-                                Горюнова Полина Алексеевна
-                            </h3>
-                            <p class="legals__item-text">
-                                Юрист международного права
-                            </p>
-                        </div>
-
-                        <div class="legals__item-hover">
-                            <div class="legals__item-hover-header">
-                                <h3 class="legals__hover-title">
+                                <h3 class="legals__item-title">
                                     Горюнова Полина Алексеевна
                                 </h3>
-                                <p class="legals__hover-subtitle">
+                                <p class="legals__item-text">
                                     Юрист международного права
                                 </p>
                             </div>
-                            <p class="legals__hover-text">
-                                Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
-                                модификации, например, юмористические вставки или слова, которые даже отдалённо не
-                                напоминают латынь.
-                            </p>
-                            <h3 class="legals__hover-title">
-                                11 лет юридической практики
-                            </h3>
 
-                            <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <mask id="path-1-inside-1_40438_91" fill="white">
-                                    <path d="M0 0H25V25H0V0Z" />
-                                </mask>
-                                <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
-                                    mask="url(#path-1-inside-1_40438_91)" />
-                                <mask id="path-3-inside-2_40438_91" fill="white">
-                                    <path d="M240 0H265V25H240V0Z" />
-                                </mask>
-                                <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z" fill="#4F8FF0"
-                                    mask="url(#path-3-inside-2_40438_91)" />
-                                <mask id="path-5-inside-3_40438_91" fill="white">
-                                    <path d="M240 349H265V374H240V349Z" />
-                                </mask>
-                                <path d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
-                                    fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
-                                <mask id="path-7-inside-4_40438_91" fill="white">
-                                    <path d="M0 349H25V374H0V349Z" />
-                                </mask>
-                                <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z" fill="#4F8FF0"
-                                    mask="url(#path-7-inside-4_40438_91)" />
-                            </svg>
-                        </div>
-
-
-
-                    </li>
-                    <li class="legals__item">
-                        <img class="legals__img" src="images/legals/Mironov.jpg" alt="Миронов">
-                        <div class="legals__box">
-                            <h3 class="legals__item-title">
-                                Миронов Александр Германович
-                            </h3>
-                            <p class="legals__item-text">
-                                Кредитный адвокат, банковский юрист
-                            </p>
-                        </div>
-
-                        <div class="legals__item-hover">
-                            <div class="legals__item-hover-header">
+                            <div class="legals__item-hover">
+                                <div class="legals__item-hover-header">
+                                    <h3 class="legals__hover-title">
+                                        Горюнова Полина Алексеевна
+                                    </h3>
+                                    <p class="legals__hover-subtitle">
+                                        Юрист международного права
+                                    </p>
+                                </div>
+                                <p class="legals__hover-text">
+                                    Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
+                                    модификации, например, юмористические вставки или слова, которые даже отдалённо не
+                                    напоминают латынь.
+                                </p>
                                 <h3 class="legals__hover-title">
+                                    11 лет юридической практики
+                                </h3>
+
+                                <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374"
+                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="path-1-inside-1_40438_91" fill="white">
+                                        <path d="M0 0H25V25H0V0Z" />
+                                    </mask>
+                                    <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
+                                        mask="url(#path-1-inside-1_40438_91)" />
+                                    <mask id="path-3-inside-2_40438_91" fill="white">
+                                        <path d="M240 0H265V25H240V0Z" />
+                                    </mask>
+                                    <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z"
+                                        fill="#4F8FF0" mask="url(#path-3-inside-2_40438_91)" />
+                                    <mask id="path-5-inside-3_40438_91" fill="white">
+                                        <path d="M240 349H265V374H240V349Z" />
+                                    </mask>
+                                    <path
+                                        d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
+                                        fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
+                                    <mask id="path-7-inside-4_40438_91" fill="white">
+                                        <path d="M0 349H25V374H0V349Z" />
+                                    </mask>
+                                    <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z"
+                                        fill="#4F8FF0" mask="url(#path-7-inside-4_40438_91)" />
+                                </svg>
+                            </div>
+
+
+
+                        </li>
+                        <li class="legals__item swiper-slide">
+                            <img class="legals__img" src="images/legals/Mironov.jpg" alt="Миронов">
+                            <div class="legals__box">
+                                <h3 class="legals__item-title">
                                     Миронов Александр Германович
                                 </h3>
-                                <p class="legals__hover-subtitle">
+                                <p class="legals__item-text">
                                     Кредитный адвокат, банковский юрист
                                 </p>
                             </div>
-                            <p class="legals__hover-text">
-                                Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
-                                модификации, например, юмористические вставки или слова, которые даже отдалённо не
-                                напоминают латынь.
-                            </p>
-                            <h3 class="legals__hover-title">
-                                14 лет юридической практики
-                            </h3>
 
-                            <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <mask id="path-1-inside-1_40438_91" fill="white">
-                                    <path d="M0 0H25V25H0V0Z" />
-                                </mask>
-                                <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
-                                    mask="url(#path-1-inside-1_40438_91)" />
-                                <mask id="path-3-inside-2_40438_91" fill="white">
-                                    <path d="M240 0H265V25H240V0Z" />
-                                </mask>
-                                <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z" fill="#4F8FF0"
-                                    mask="url(#path-3-inside-2_40438_91)" />
-                                <mask id="path-5-inside-3_40438_91" fill="white">
-                                    <path d="M240 349H265V374H240V349Z" />
-                                </mask>
-                                <path d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
-                                    fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
-                                <mask id="path-7-inside-4_40438_91" fill="white">
-                                    <path d="M0 349H25V374H0V349Z" />
-                                </mask>
-                                <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z" fill="#4F8FF0"
-                                    mask="url(#path-7-inside-4_40438_91)" />
-                            </svg>
-                        </div>
-
-
-
-                    </li>
-                    <li class="legals__item">
-                        <img class="legals__img" src="images/legals/Shestakova.jpg" alt="Шестакова">
-                        <div class="legals__box">
-                            <h3 class="legals__item-title">
-                                Шестакова Елизавета Егоровна
-                            </h3>
-                            <p class="legals__item-text">
-                                Юредический консультант
-                            </p>
-                        </div>
-
-                        <div class="legals__item-hover">
-                            <div class="legals__item-hover-header">
+                            <div class="legals__item-hover">
+                                <div class="legals__item-hover-header">
+                                    <h3 class="legals__hover-title">
+                                        Миронов Александр Германович
+                                    </h3>
+                                    <p class="legals__hover-subtitle">
+                                        Кредитный адвокат, банковский юрист
+                                    </p>
+                                </div>
+                                <p class="legals__hover-text">
+                                    Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
+                                    модификации, например, юмористические вставки или слова, которые даже отдалённо не
+                                    напоминают латынь.
+                                </p>
                                 <h3 class="legals__hover-title">
+                                    14 лет юридической практики
+                                </h3>
+
+                                <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374"
+                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="path-1-inside-1_40438_91" fill="white">
+                                        <path d="M0 0H25V25H0V0Z" />
+                                    </mask>
+                                    <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
+                                        mask="url(#path-1-inside-1_40438_91)" />
+                                    <mask id="path-3-inside-2_40438_91" fill="white">
+                                        <path d="M240 0H265V25H240V0Z" />
+                                    </mask>
+                                    <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z"
+                                        fill="#4F8FF0" mask="url(#path-3-inside-2_40438_91)" />
+                                    <mask id="path-5-inside-3_40438_91" fill="white">
+                                        <path d="M240 349H265V374H240V349Z" />
+                                    </mask>
+                                    <path
+                                        d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
+                                        fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
+                                    <mask id="path-7-inside-4_40438_91" fill="white">
+                                        <path d="M0 349H25V374H0V349Z" />
+                                    </mask>
+                                    <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z"
+                                        fill="#4F8FF0" mask="url(#path-7-inside-4_40438_91)" />
+                                </svg>
+                            </div>
+
+
+
+                        </li>
+                        <li class="legals__item swiper-slide">
+                            <img class="legals__img" src="images/legals/Shestakova.jpg" alt="Шестакова">
+                            <div class="legals__box">
+                                <h3 class="legals__item-title">
                                     Шестакова Елизавета Егоровна
                                 </h3>
-                                <p class="legals__hover-subtitle">
+                                <p class="legals__item-text">
                                     Юредический консультант
                                 </p>
                             </div>
-                            <p class="legals__hover-text">
-                                Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
-                                модификации, например, юмористические вставки или слова, которые даже отдалённо не
-                                напоминают латынь.
-                            </p>
-                            <h3 class="legals__hover-title">
-                                12 лет юридической практики
-                            </h3>
 
-                            <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <mask id="path-1-inside-1_40438_91" fill="white">
-                                    <path d="M0 0H25V25H0V0Z" />
-                                </mask>
-                                <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
-                                    mask="url(#path-1-inside-1_40438_91)" />
-                                <mask id="path-3-inside-2_40438_91" fill="white">
-                                    <path d="M240 0H265V25H240V0Z" />
-                                </mask>
-                                <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z" fill="#4F8FF0"
-                                    mask="url(#path-3-inside-2_40438_91)" />
-                                <mask id="path-5-inside-3_40438_91" fill="white">
-                                    <path d="M240 349H265V374H240V349Z" />
-                                </mask>
-                                <path d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
-                                    fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
-                                <mask id="path-7-inside-4_40438_91" fill="white">
-                                    <path d="M0 349H25V374H0V349Z" />
-                                </mask>
-                                <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z" fill="#4F8FF0"
-                                    mask="url(#path-7-inside-4_40438_91)" />
-                            </svg>
-                        </div>
-
-
-
-                    </li>
-                    <li class="legals__item">
-                        <img class="legals__img" src="images/legals/Arhipov.jpg" alt="Архипов">
-                        <div class="legals__box">
-                            <h3 class="legals__item-title">
-                                Архипов Максим Константинович
-                            </h3>
-                            <p class="legals__item-text">
-                                корпаративный юрист
-                            </p>
-                        </div>
-
-                        <div class="legals__item-hover">
-                            <div class="legals__item-hover-header">
+                            <div class="legals__item-hover">
+                                <div class="legals__item-hover-header">
+                                    <h3 class="legals__hover-title">
+                                        Шестакова Елизавета Егоровна
+                                    </h3>
+                                    <p class="legals__hover-subtitle">
+                                        Юредический консультант
+                                    </p>
+                                </div>
+                                <p class="legals__hover-text">
+                                    Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
+                                    модификации, например, юмористические вставки или слова, которые даже отдалённо не
+                                    напоминают латынь.
+                                </p>
                                 <h3 class="legals__hover-title">
+                                    12 лет юридической практики
+                                </h3>
+
+                                <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374"
+                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="path-1-inside-1_40438_91" fill="white">
+                                        <path d="M0 0H25V25H0V0Z" />
+                                    </mask>
+                                    <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
+                                        mask="url(#path-1-inside-1_40438_91)" />
+                                    <mask id="path-3-inside-2_40438_91" fill="white">
+                                        <path d="M240 0H265V25H240V0Z" />
+                                    </mask>
+                                    <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z"
+                                        fill="#4F8FF0" mask="url(#path-3-inside-2_40438_91)" />
+                                    <mask id="path-5-inside-3_40438_91" fill="white">
+                                        <path d="M240 349H265V374H240V349Z" />
+                                    </mask>
+                                    <path
+                                        d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
+                                        fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
+                                    <mask id="path-7-inside-4_40438_91" fill="white">
+                                        <path d="M0 349H25V374H0V349Z" />
+                                    </mask>
+                                    <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z"
+                                        fill="#4F8FF0" mask="url(#path-7-inside-4_40438_91)" />
+                                </svg>
+                            </div>
+
+
+
+                        </li>
+                        <li class="legals__item swiper-slide">
+                            <img class="legals__img" src="images/legals/Arhipov.jpg" alt="Архипов">
+                            <div class="legals__box">
+                                <h3 class="legals__item-title">
                                     Архипов Максим Константинович
                                 </h3>
-                                <p class="legals__hover-subtitle">
+                                <p class="legals__item-text">
                                     корпаративный юрист
                                 </p>
                             </div>
-                            <p class="legals__hover-text">
-                                Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
-                                модификации, например, юмористические вставки или слова, которые даже отдалённо не
-                                напоминают латынь.
-                            </p>
-                            <h3 class="legals__hover-title">
-                                12 лет юридической практики
-                            </h3>
 
-                            <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374" fill="none"
-                                xmlns="http://www.w3.org/2000/svg">
-                                <mask id="path-1-inside-1_40438_91" fill="white">
-                                    <path d="M0 0H25V25H0V0Z" />
-                                </mask>
-                                <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
-                                    mask="url(#path-1-inside-1_40438_91)" />
-                                <mask id="path-3-inside-2_40438_91" fill="white">
-                                    <path d="M240 0H265V25H240V0Z" />
-                                </mask>
-                                <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z" fill="#4F8FF0"
-                                    mask="url(#path-3-inside-2_40438_91)" />
-                                <mask id="path-5-inside-3_40438_91" fill="white">
-                                    <path d="M240 349H265V374H240V349Z" />
-                                </mask>
-                                <path d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
-                                    fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
-                                <mask id="path-7-inside-4_40438_91" fill="white">
-                                    <path d="M0 349H25V374H0V349Z" />
-                                </mask>
-                                <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z" fill="#4F8FF0"
-                                    mask="url(#path-7-inside-4_40438_91)" />
-                            </svg>
-                        </div>
+                            <div class="legals__item-hover">
+                                <div class="legals__item-hover-header">
+                                    <h3 class="legals__hover-title">
+                                        Архипов Максим Константинович
+                                    </h3>
+                                    <p class="legals__hover-subtitle">
+                                        корпаративный юрист
+                                    </p>
+                                </div>
+                                <p class="legals__hover-text">
+                                    Есть много вариантов Lorem Ipsum, но большинство из них имеет не всегда приемлемые
+                                    модификации, например, юмористические вставки или слова, которые даже отдалённо не
+                                    напоминают латынь.
+                                </p>
+                                <h3 class="legals__hover-title">
+                                    12 лет юридической практики
+                                </h3>
 
-                    </li>
-                </ul>
+                                <svg class="legals__item-border" width="265" height="374" viewBox="0 0 265 374"
+                                    fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <mask id="path-1-inside-1_40438_91" fill="white">
+                                        <path d="M0 0H25V25H0V0Z" />
+                                    </mask>
+                                    <path d="M0 0V-1H-1V0H0ZM0 1H25V-1H0V1ZM1 25V0H-1V25H1Z" fill="#4F8FF0"
+                                        mask="url(#path-1-inside-1_40438_91)" />
+                                    <mask id="path-3-inside-2_40438_91" fill="white">
+                                        <path d="M240 0H265V25H240V0Z" />
+                                    </mask>
+                                    <path d="M265 0H266V-1H265V0ZM240 1H265V-1H240V1ZM264 0V25H266V0H264Z"
+                                        fill="#4F8FF0" mask="url(#path-3-inside-2_40438_91)" />
+                                    <mask id="path-5-inside-3_40438_91" fill="white">
+                                        <path d="M240 349H265V374H240V349Z" />
+                                    </mask>
+                                    <path
+                                        d="M265 374V375H266V374H265ZM264 349V374H266V349H264ZM265 373H240V375H265V373Z"
+                                        fill="#4F8FF0" mask="url(#path-5-inside-3_40438_91)" />
+                                    <mask id="path-7-inside-4_40438_91" fill="white">
+                                        <path d="M0 349H25V374H0V349Z" />
+                                    </mask>
+                                    <path d="M0 374H-1V375H0V374ZM25 373H0V375H25V373ZM1 374V349H-1V374H1Z"
+                                        fill="#4F8FF0" mask="url(#path-7-inside-4_40438_91)" />
+                                </svg>
+                            </div>
+
+                        </li>
+                    </ul>
+                </div>
             </div>
         </section>
 
-        <section class="reviews">
+        <section class="reviews section-offset">
             <div class="container">
-                <h2 class="reviews__title section-title">
-                    что о нас говорят клиенты
-                </h2>
+                <div class="reviews__header">
+                    <h2 class="reviews__title section-title">
+                        что о нас говорят клиенты
+                    </h2>
+                    <div class="reviews-slider-buttons">
+                        <button class="reviews-slider-prev">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M13.3333 18.3334L5 10L13.3333 1.66669L14.8125 3.14585L7.95833 10L14.8125 16.8542L13.3333 18.3334Z"
+                                    fill="#4F8FF0" />
+                            </svg>
+                        </button>
 
-                <ul class="reviews__items">
-                    <li class="reviews__item">
-                        <div class="reviews__item-header">
-                            <img class="reviews__img" src="images/reviews/Anastasiya.jpg" alt="Анастасия">
-                            <div class="reviews__user-info">
-                                <p class="reviews__item-subtitle">
-                                    ООО “ИТ Консалтинг”
-                                </p>
-                                <h3 class="reviews__item-title">
-                                    Логинова Анастасия
-                                </h3>
+                        <svg width="16" height="30" viewBox="0 0 16 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <line x1="0.898813" y1="29.1998" x2="14.9267" y2="0.438342" stroke="#4F8FF0"
+                                stroke-width="2" />
+                        </svg>
+
+                        <button class="reviews-slider-next">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.68742 18.3334L5.20825 16.8542L12.0624 10L5.20825 3.14585L6.68742 1.66669L15.0208 10L6.68742 18.3334Z"
+                                    fill="#4F8FF0" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="swiper reviews-swiper">
+                    <ul class="reviews__items swiper-wrapper">
+                        <li class="reviews__item swiper-slide">
+                            <div class="reviews__item-header">
+                                <img class="reviews__img" src="images/reviews/Anastasiya.jpg" alt="Анастасия">
+                                <div class="reviews__user-info">
+                                    <p class="reviews__item-subtitle">
+                                        ООО “ИТ Консалтинг”
+                                    </p>
+                                    <h3 class="reviews__item-title">
+                                        Логинова Анастасия
+                                    </h3>
+                                </div>
                             </div>
-                        </div>
-                        <p class="reviews__item-text">
-                            Многие думают, что Lorem Ipsum - взятый с потолка псевдо-латинский набор слов, но это не
-                            совсем так. Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более
-                            двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат
-                            Вирджиния, взял одно из самых странных слов ...
-                        </p>
-                    </li>
-                    <li class="reviews__item">
-                        <div class="reviews__item-header">
-                            <img class="reviews__img" src="images/reviews/Sergey.jpg" alt="Сергей">
-                            <div class="reviews__user-info">
-                                <p class="reviews__item-subtitle">
-                                    АО “ПРОМАРШ”
-                                </p>
-                                <h3 class="reviews__item-title">
-                                    Макаров Сергей
-                                </h3>
+                            <p class="reviews__item-text">
+                                Многие думают, что Lorem Ipsum - взятый с потолка псевдо-латинский набор слов, но это не
+                                совсем так. Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть
+                                более
+                                двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney,
+                                штат
+                                Вирджиния, взял одно из самых странных слов ...
+                            </p>
+                        </li>
+                        <li class="reviews__item swiper-slide">
+                            <div class="reviews__item-header">
+                                <img class="reviews__img" src="images/reviews/Sergey.jpg" alt="Сергей">
+                                <div class="reviews__user-info">
+                                    <p class="reviews__item-subtitle">
+                                        АО “ПРОМАРШ”
+                                    </p>
+                                    <h3 class="reviews__item-title">
+                                        Макаров Сергей
+                                    </h3>
+                                </div>
                             </div>
-                        </div>
-                        <p class="reviews__item-text">
-                            Если вам нужен Lorem Ipsum для серьёзного проекта, вы наверняка не хотите какой-нибудь
-                            шутки, скрытой в середине абзаца. Также все другие известные генераторы Lorem Ipsum
-                            используют один и тот же текст, который они просто повторяют, пока не достигнут нужный
-                            объём.
-                        </p>
-                    </li>
-                </ul>
+                            <p class="reviews__item-text">
+                                Если вам нужен Lorem Ipsum для серьёзного проекта, вы наверняка не хотите какой-нибудь
+                                шутки, скрытой в середине абзаца. Также все другие известные генераторы Lorem Ipsum
+                                используют один и тот же текст, который они просто повторяют, пока не достигнут нужный
+                                объём.
+                            </p>
+                        </li>
+
+                        <li class="reviews__item swiper-slide">
+                            <div class="reviews__item-header">
+                                <img class="reviews__img" src="images/reviews/Sergey.jpg" alt="Сергей">
+                                <div class="reviews__user-info">
+                                    <p class="reviews__item-subtitle">
+                                        АО “ПРОМАРШ”
+                                    </p>
+                                    <h3 class="reviews__item-title">
+                                        Макаров Сергей
+                                    </h3>
+                                </div>
+                            </div>
+                            <p class="reviews__item-text">
+                                Если вам нужен Lorem Ipsum для серьёзного проекта, вы наверняка не хотите какой-нибудь
+                                шутки, скрытой в середине абзаца. Также все другие известные генераторы Lorem Ipsum
+                                используют один и тот же текст, который они просто повторяют, пока не достигнут нужный
+                                объём.
+                            </p>
+                        </li>
+
+                        <li class="reviews__item swiper-slide">
+                            <div class="reviews__item-header">
+                                <img class="reviews__img" src="images/reviews/Sergey.jpg" alt="Сергей">
+                                <div class="reviews__user-info">
+                                    <p class="reviews__item-subtitle">
+                                        АО “ПРОМАРШ”
+                                    </p>
+                                    <h3 class="reviews__item-title">
+                                        Макаров Сергей
+                                    </h3>
+                                </div>
+                            </div>
+                            <p class="reviews__item-text">
+                                Если вам нужен Lorem Ipsum для серьёзного проекта, вы наверняка не хотите какой-нибудь
+                                шутки, скрытой в середине абзаца. Также все другие известные генераторы Lorem Ipsum
+                                используют один и тот же текст, который они просто повторяют, пока не достигнут нужный
+                                объём.
+                            </p>
+                        </li>
+                    </ul>
+                </div>
 
                 <div class="reviews__btns">
                     <button class="reviews__btn">все отзывы</button>
@@ -721,7 +809,7 @@
             </div>
         </section>
 
-        <section class="materials">
+        <section class="materials section-offset">
             <div class="container">
                 <h2 class="materials__title section-title">полезные материалы</h2>
                 <p class="materials__subtitle">
@@ -729,174 +817,179 @@
                     Ipsum используют потому, что тот обеспечивает более или менее стандартное заполнение шаблона
                 </p>
 
-                <ul class="materials__items">
-                    <li class="materials__item">
-                        <div class="materials__header">
-                            <img class="materials__img" src="images/materials/material-1.jpg" alt="Небоскрёбы">
-                            <div class="materials__hover">
-                                <svg class="materials__item-border" width="372" height="230" viewBox="0 0 372 230"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_29" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_29)" />
-                                    <mask id="path-3-inside-2_40438_29" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_29)" />
-                                    <mask id="path-5-inside-3_40438_29" fill="white">
-                                        <path d="M0 195H35V230H0V195Z" />
-                                    </mask>
-                                    <path d="M0 230H-1V231H0V230ZM35 229H0V231H35V229ZM1 230V195H-1V230H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_29)" />
-                                    <mask id="path-7-inside-4_40438_29" fill="white">
-                                        <path d="M337 195H372V230H337V195Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 230V231H373V230H372ZM371 195V230H373V195H371ZM372 229H337V231H372V229Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_29)" />
-                                </svg>
+                <div class="swiper materials-swiper">
+                    <ul class="materials__items swiper-wrapper">
+                        <li class="materials__item swiper-slide">
+                            <div class="materials__header">
+                                <img class="materials__img" src="images/materials/material-1.jpg" alt="Небоскрёбы">
+                                <div class="materials__hover">
+                                    <svg class="materials__item-border" width="372" height="230" viewBox="0 0 372 230"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_29" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_29)" />
+                                        <mask id="path-3-inside-2_40438_29" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_29)" />
+                                        <mask id="path-5-inside-3_40438_29" fill="white">
+                                            <path d="M0 195H35V230H0V195Z" />
+                                        </mask>
+                                        <path d="M0 230H-1V231H0V230ZM35 229H0V231H35V229ZM1 230V195H-1V230H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_29)" />
+                                        <mask id="path-7-inside-4_40438_29" fill="white">
+                                            <path d="M337 195H372V230H337V195Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 230V231H373V230H372ZM371 195V230H373V195H371ZM372 229H337V231H372V229Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_29)" />
+                                    </svg>
 
-                                <svg class="materials__icon" width="42" height="40" viewBox="0 0 42 40" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <rect width="41.165" height="40" fill="white" />
-                                    <path
-                                        d="M30.1923 19.7875C29.4358 17.886 28.1225 16.2416 26.4146 15.0576C24.7068 13.8735 22.6794 13.2016 20.5828 13.125C18.4863 13.2016 16.4589 13.8735 14.751 15.0576C13.0432 16.2416 11.7299 17.886 10.9734 19.7875C10.9223 19.9248 10.9223 20.0752 10.9734 20.2125C11.7299 22.114 13.0432 23.7584 14.751 24.9424C16.4589 26.1265 18.4863 26.7984 20.5828 26.875C22.6794 26.7984 24.7068 26.1265 26.4146 24.9424C28.1225 23.7584 29.4358 22.114 30.1923 20.2125C30.2434 20.0752 30.2434 19.9248 30.1923 19.7875ZM20.5828 25.625C17.1739 25.625 13.5719 23.1687 12.2662 20C13.5719 16.8312 17.1739 14.375 20.5828 14.375C23.9918 14.375 27.5938 16.8312 28.8995 20C27.5938 23.1687 23.9918 25.625 20.5828 25.625Z"
-                                        fill="#4F8FF0" />
-                                    <path
-                                        d="M20.5829 16.25C19.8196 16.25 19.0734 16.4699 18.4388 16.882C17.8041 17.294 17.3095 17.8797 17.0174 18.5649C16.7253 19.2502 16.6489 20.0042 16.7978 20.7316C16.9467 21.459 17.3143 22.1272 17.854 22.6517C18.3937 23.1761 19.0813 23.5333 19.83 23.6779C20.5786 23.8226 21.3545 23.7484 22.0597 23.4645C22.7649 23.1807 23.3676 22.7001 23.7917 22.0834C24.2157 21.4667 24.4421 20.7417 24.4421 20C24.4421 19.0054 24.0355 18.0516 23.3117 17.3483C22.588 16.6451 21.6064 16.25 20.5829 16.25ZM20.5829 22.5C20.074 22.5 19.5766 22.3534 19.1535 22.0787C18.7304 21.804 18.4006 21.4135 18.2059 20.9567C18.0112 20.4999 17.9602 19.9972 18.0595 19.5123C18.1588 19.0273 18.4038 18.5819 18.7636 18.2322C19.1234 17.8826 19.5818 17.6445 20.0809 17.548C20.58 17.4516 21.0973 17.5011 21.5674 17.6903C22.0376 17.8795 22.4394 18.2 22.7221 18.6111C23.0048 19.0222 23.1557 19.5055 23.1557 20C23.1557 20.663 22.8846 21.2989 22.4021 21.7678C21.9196 22.2366 21.2652 22.5 20.5829 22.5Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="materials__icon" width="42" height="40" viewBox="0 0 42 40" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="41.165" height="40" fill="white" />
+                                        <path
+                                            d="M30.1923 19.7875C29.4358 17.886 28.1225 16.2416 26.4146 15.0576C24.7068 13.8735 22.6794 13.2016 20.5828 13.125C18.4863 13.2016 16.4589 13.8735 14.751 15.0576C13.0432 16.2416 11.7299 17.886 10.9734 19.7875C10.9223 19.9248 10.9223 20.0752 10.9734 20.2125C11.7299 22.114 13.0432 23.7584 14.751 24.9424C16.4589 26.1265 18.4863 26.7984 20.5828 26.875C22.6794 26.7984 24.7068 26.1265 26.4146 24.9424C28.1225 23.7584 29.4358 22.114 30.1923 20.2125C30.2434 20.0752 30.2434 19.9248 30.1923 19.7875ZM20.5828 25.625C17.1739 25.625 13.5719 23.1687 12.2662 20C13.5719 16.8312 17.1739 14.375 20.5828 14.375C23.9918 14.375 27.5938 16.8312 28.8995 20C27.5938 23.1687 23.9918 25.625 20.5828 25.625Z"
+                                            fill="#4F8FF0" />
+                                        <path
+                                            d="M20.5829 16.25C19.8196 16.25 19.0734 16.4699 18.4388 16.882C17.8041 17.294 17.3095 17.8797 17.0174 18.5649C16.7253 19.2502 16.6489 20.0042 16.7978 20.7316C16.9467 21.459 17.3143 22.1272 17.854 22.6517C18.3937 23.1761 19.0813 23.5333 19.83 23.6779C20.5786 23.8226 21.3545 23.7484 22.0597 23.4645C22.7649 23.1807 23.3676 22.7001 23.7917 22.0834C24.2157 21.4667 24.4421 20.7417 24.4421 20C24.4421 19.0054 24.0355 18.0516 23.3117 17.3483C22.588 16.6451 21.6064 16.25 20.5829 16.25ZM20.5829 22.5C20.074 22.5 19.5766 22.3534 19.1535 22.0787C18.7304 21.804 18.4006 21.4135 18.2059 20.9567C18.0112 20.4999 17.9602 19.9972 18.0595 19.5123C18.1588 19.0273 18.4038 18.5819 18.7636 18.2322C19.1234 17.8826 19.5818 17.6445 20.0809 17.548C20.58 17.4516 21.0973 17.5011 21.5674 17.6903C22.0376 17.8795 22.4394 18.2 22.7221 18.6111C23.0048 19.0222 23.1557 19.5055 23.1557 20C23.1557 20.663 22.8846 21.2989 22.4021 21.7678C21.9196 22.2366 21.2652 22.5 20.5829 22.5Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
+                                </div>
                             </div>
-                        </div>
 
 
-                        <h3 class="materials__item-title">
-                            Воистину радостный звук: шёпот бессменных лидеров
-                        </h3>
-                        <time class="materials__date" datetime="2023-04-24">24 апр. 2023 г.</time>
-                        <p class="materials__text">
-                            Предварительные выводы неутешительны: синтетическое тестирование, а также свежий взгляд на
-                            привычные вещи — безусловно открывает новые горизонты для экономической целесообразности
-                            принимаемых решений.
-                        </p>
+                            <h3 class="materials__item-title">
+                                Воистину радостный звук: шёпот бессменных лидеров
+                            </h3>
+                            <time class="materials__date" datetime="2023-04-24">24 апр. 2023 г.</time>
+                            <p class="materials__text">
+                                Предварительные выводы неутешительны: синтетическое тестирование, а также свежий взгляд
+                                на
+                                привычные вещи — безусловно открывает новые горизонты для экономической целесообразности
+                                принимаемых решений.
+                            </p>
 
 
-                    </li>
-                    <li class="materials__item">
-                        <div class="materials__header">
-                            <img class="materials__img" src="images/materials/material-2.jpg" alt="Башня">
-                            <div class="materials__hover">
+                        </li>
+                        <li class="materials__item swiper-slide">
+                            <div class="materials__header">
+                                <img class="materials__img" src="images/materials/material-2.jpg" alt="Башня">
+                                <div class="materials__hover">
 
-                                <svg class="materials__item-border" width="372" height="230" viewBox="0 0 372 230"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_29" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_29)" />
-                                    <mask id="path-3-inside-2_40438_29" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_29)" />
-                                    <mask id="path-5-inside-3_40438_29" fill="white">
-                                        <path d="M0 195H35V230H0V195Z" />
-                                    </mask>
-                                    <path d="M0 230H-1V231H0V230ZM35 229H0V231H35V229ZM1 230V195H-1V230H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_29)" />
-                                    <mask id="path-7-inside-4_40438_29" fill="white">
-                                        <path d="M337 195H372V230H337V195Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 230V231H373V230H372ZM371 195V230H373V195H371ZM372 229H337V231H372V229Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_29)" />
-                                </svg>
+                                    <svg class="materials__item-border" width="372" height="230" viewBox="0 0 372 230"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_29" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_29)" />
+                                        <mask id="path-3-inside-2_40438_29" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_29)" />
+                                        <mask id="path-5-inside-3_40438_29" fill="white">
+                                            <path d="M0 195H35V230H0V195Z" />
+                                        </mask>
+                                        <path d="M0 230H-1V231H0V230ZM35 229H0V231H35V229ZM1 230V195H-1V230H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_29)" />
+                                        <mask id="path-7-inside-4_40438_29" fill="white">
+                                            <path d="M337 195H372V230H337V195Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 230V231H373V230H372ZM371 195V230H373V195H371ZM372 229H337V231H372V229Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_29)" />
+                                    </svg>
 
-                                <svg width="42" height="40" viewBox="0 0 42 40" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <rect width="41.165" height="40" fill="white" />
-                                    <path
-                                        d="M30.1923 19.7875C29.4358 17.886 28.1225 16.2416 26.4146 15.0576C24.7068 13.8735 22.6794 13.2016 20.5828 13.125C18.4863 13.2016 16.4589 13.8735 14.751 15.0576C13.0432 16.2416 11.7299 17.886 10.9734 19.7875C10.9223 19.9248 10.9223 20.0752 10.9734 20.2125C11.7299 22.114 13.0432 23.7584 14.751 24.9424C16.4589 26.1265 18.4863 26.7984 20.5828 26.875C22.6794 26.7984 24.7068 26.1265 26.4146 24.9424C28.1225 23.7584 29.4358 22.114 30.1923 20.2125C30.2434 20.0752 30.2434 19.9248 30.1923 19.7875ZM20.5828 25.625C17.1739 25.625 13.5719 23.1687 12.2662 20C13.5719 16.8312 17.1739 14.375 20.5828 14.375C23.9918 14.375 27.5938 16.8312 28.8995 20C27.5938 23.1687 23.9918 25.625 20.5828 25.625Z"
-                                        fill="#4F8FF0" />
-                                    <path
-                                        d="M20.5829 16.25C19.8196 16.25 19.0734 16.4699 18.4388 16.882C17.8041 17.294 17.3095 17.8797 17.0174 18.5649C16.7253 19.2502 16.6489 20.0042 16.7978 20.7316C16.9467 21.459 17.3143 22.1272 17.854 22.6517C18.3937 23.1761 19.0813 23.5333 19.83 23.6779C20.5786 23.8226 21.3545 23.7484 22.0597 23.4645C22.7649 23.1807 23.3676 22.7001 23.7917 22.0834C24.2157 21.4667 24.4421 20.7417 24.4421 20C24.4421 19.0054 24.0355 18.0516 23.3117 17.3483C22.588 16.6451 21.6064 16.25 20.5829 16.25ZM20.5829 22.5C20.074 22.5 19.5766 22.3534 19.1535 22.0787C18.7304 21.804 18.4006 21.4135 18.2059 20.9567C18.0112 20.4999 17.9602 19.9972 18.0595 19.5123C18.1588 19.0273 18.4038 18.5819 18.7636 18.2322C19.1234 17.8826 19.5818 17.6445 20.0809 17.548C20.58 17.4516 21.0973 17.5011 21.5674 17.6903C22.0376 17.8795 22.4394 18.2 22.7221 18.6111C23.0048 19.0222 23.1557 19.5055 23.1557 20C23.1557 20.663 22.8846 21.2989 22.4021 21.7678C21.9196 22.2366 21.2652 22.5 20.5829 22.5Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg width="42" height="40" viewBox="0 0 42 40" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="41.165" height="40" fill="white" />
+                                        <path
+                                            d="M30.1923 19.7875C29.4358 17.886 28.1225 16.2416 26.4146 15.0576C24.7068 13.8735 22.6794 13.2016 20.5828 13.125C18.4863 13.2016 16.4589 13.8735 14.751 15.0576C13.0432 16.2416 11.7299 17.886 10.9734 19.7875C10.9223 19.9248 10.9223 20.0752 10.9734 20.2125C11.7299 22.114 13.0432 23.7584 14.751 24.9424C16.4589 26.1265 18.4863 26.7984 20.5828 26.875C22.6794 26.7984 24.7068 26.1265 26.4146 24.9424C28.1225 23.7584 29.4358 22.114 30.1923 20.2125C30.2434 20.0752 30.2434 19.9248 30.1923 19.7875ZM20.5828 25.625C17.1739 25.625 13.5719 23.1687 12.2662 20C13.5719 16.8312 17.1739 14.375 20.5828 14.375C23.9918 14.375 27.5938 16.8312 28.8995 20C27.5938 23.1687 23.9918 25.625 20.5828 25.625Z"
+                                            fill="#4F8FF0" />
+                                        <path
+                                            d="M20.5829 16.25C19.8196 16.25 19.0734 16.4699 18.4388 16.882C17.8041 17.294 17.3095 17.8797 17.0174 18.5649C16.7253 19.2502 16.6489 20.0042 16.7978 20.7316C16.9467 21.459 17.3143 22.1272 17.854 22.6517C18.3937 23.1761 19.0813 23.5333 19.83 23.6779C20.5786 23.8226 21.3545 23.7484 22.0597 23.4645C22.7649 23.1807 23.3676 22.7001 23.7917 22.0834C24.2157 21.4667 24.4421 20.7417 24.4421 20C24.4421 19.0054 24.0355 18.0516 23.3117 17.3483C22.588 16.6451 21.6064 16.25 20.5829 16.25ZM20.5829 22.5C20.074 22.5 19.5766 22.3534 19.1535 22.0787C18.7304 21.804 18.4006 21.4135 18.2059 20.9567C18.0112 20.4999 17.9602 19.9972 18.0595 19.5123C18.1588 19.0273 18.4038 18.5819 18.7636 18.2322C19.1234 17.8826 19.5818 17.6445 20.0809 17.548C20.58 17.4516 21.0973 17.5011 21.5674 17.6903C22.0376 17.8795 22.4394 18.2 22.7221 18.6111C23.0048 19.0222 23.1557 19.5055 23.1557 20C23.1557 20.663 22.8846 21.2989 22.4021 21.7678C21.9196 22.2366 21.2652 22.5 20.5829 22.5Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
+                                </div>
                             </div>
-                        </div>
 
-                        <h3 class="materials__item-title">
-                            Франция намерена исследовать, почему объемы выросли
-                        </h3>
-                        <time class="materials__date" datetime="2023-03-12">12 мар. 2023 г.</time>
-                        <p class="materials__text">
-                            Для современного мира новая модель организационной деятельности влечет за собой процесс
-                            внедрения и модернизации вывода текущих активов. Являясь всего лишь частью общей картины,
-                            базовые сценарии поведения...
-                        </p>
+                            <h3 class="materials__item-title">
+                                Франция намерена исследовать, почему объемы выросли
+                            </h3>
+                            <time class="materials__date" datetime="2023-03-12">12 мар. 2023 г.</time>
+                            <p class="materials__text">
+                                Для современного мира новая модель организационной деятельности влечет за собой процесс
+                                внедрения и модернизации вывода текущих активов. Являясь всего лишь частью общей
+                                картины,
+                                базовые сценарии поведения...
+                            </p>
 
 
-                    </li>
-                    <li class="materials__item">
-                        <div class="materials__header">
-                            <img class="materials__img" src="images/materials/material-3.jpg" alt="Руки">
-                            <div class="materials__hover">
-                                <svg class="materials__item-border" width="372" height="230" viewBox="0 0 372 230"
-                                    fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <mask id="path-1-inside-1_40438_29" fill="white">
-                                        <path d="M0 0H35V35H0V0Z" />
-                                    </mask>
-                                    <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
-                                        mask="url(#path-1-inside-1_40438_29)" />
-                                    <mask id="path-3-inside-2_40438_29" fill="white">
-                                        <path d="M337 0H372V35H337V0Z" />
-                                    </mask>
-                                    <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z" fill="white"
-                                        mask="url(#path-3-inside-2_40438_29)" />
-                                    <mask id="path-5-inside-3_40438_29" fill="white">
-                                        <path d="M0 195H35V230H0V195Z" />
-                                    </mask>
-                                    <path d="M0 230H-1V231H0V230ZM35 229H0V231H35V229ZM1 230V195H-1V230H1Z" fill="white"
-                                        mask="url(#path-5-inside-3_40438_29)" />
-                                    <mask id="path-7-inside-4_40438_29" fill="white">
-                                        <path d="M337 195H372V230H337V195Z" />
-                                    </mask>
-                                    <path
-                                        d="M372 230V231H373V230H372ZM371 195V230H373V195H371ZM372 229H337V231H372V229Z"
-                                        fill="white" mask="url(#path-7-inside-4_40438_29)" />
-                                </svg>
+                        </li>
+                        <li class="materials__item swiper-slide">
+                            <div class="materials__header">
+                                <img class="materials__img" src="images/materials/material-3.jpg" alt="Руки">
+                                <div class="materials__hover">
+                                    <svg class="materials__item-border" width="372" height="230" viewBox="0 0 372 230"
+                                        fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_40438_29" fill="white">
+                                            <path d="M0 0H35V35H0V0Z" />
+                                        </mask>
+                                        <path d="M0 0V-1H-1V0H0ZM0 1H35V-1H0V1ZM1 35V0H-1V35H1Z" fill="white"
+                                            mask="url(#path-1-inside-1_40438_29)" />
+                                        <mask id="path-3-inside-2_40438_29" fill="white">
+                                            <path d="M337 0H372V35H337V0Z" />
+                                        </mask>
+                                        <path d="M372 0H373V-1H372V0ZM337 1H372V-1H337V1ZM371 0V35H373V0H371Z"
+                                            fill="white" mask="url(#path-3-inside-2_40438_29)" />
+                                        <mask id="path-5-inside-3_40438_29" fill="white">
+                                            <path d="M0 195H35V230H0V195Z" />
+                                        </mask>
+                                        <path d="M0 230H-1V231H0V230ZM35 229H0V231H35V229ZM1 230V195H-1V230H1Z"
+                                            fill="white" mask="url(#path-5-inside-3_40438_29)" />
+                                        <mask id="path-7-inside-4_40438_29" fill="white">
+                                            <path d="M337 195H372V230H337V195Z" />
+                                        </mask>
+                                        <path
+                                            d="M372 230V231H373V230H372ZM371 195V230H373V195H371ZM372 229H337V231H372V229Z"
+                                            fill="white" mask="url(#path-7-inside-4_40438_29)" />
+                                    </svg>
 
-                                <svg class="materials__icon" width="42" height="40" viewBox="0 0 42 40" fill="none"
-                                    xmlns="http://www.w3.org/2000/svg">
-                                    <rect width="41.165" height="40" fill="white" />
-                                    <path
-                                        d="M30.1923 19.7875C29.4358 17.886 28.1225 16.2416 26.4146 15.0576C24.7068 13.8735 22.6794 13.2016 20.5828 13.125C18.4863 13.2016 16.4589 13.8735 14.751 15.0576C13.0432 16.2416 11.7299 17.886 10.9734 19.7875C10.9223 19.9248 10.9223 20.0752 10.9734 20.2125C11.7299 22.114 13.0432 23.7584 14.751 24.9424C16.4589 26.1265 18.4863 26.7984 20.5828 26.875C22.6794 26.7984 24.7068 26.1265 26.4146 24.9424C28.1225 23.7584 29.4358 22.114 30.1923 20.2125C30.2434 20.0752 30.2434 19.9248 30.1923 19.7875ZM20.5828 25.625C17.1739 25.625 13.5719 23.1687 12.2662 20C13.5719 16.8312 17.1739 14.375 20.5828 14.375C23.9918 14.375 27.5938 16.8312 28.8995 20C27.5938 23.1687 23.9918 25.625 20.5828 25.625Z"
-                                        fill="#4F8FF0" />
-                                    <path
-                                        d="M20.5829 16.25C19.8196 16.25 19.0734 16.4699 18.4388 16.882C17.8041 17.294 17.3095 17.8797 17.0174 18.5649C16.7253 19.2502 16.6489 20.0042 16.7978 20.7316C16.9467 21.459 17.3143 22.1272 17.854 22.6517C18.3937 23.1761 19.0813 23.5333 19.83 23.6779C20.5786 23.8226 21.3545 23.7484 22.0597 23.4645C22.7649 23.1807 23.3676 22.7001 23.7917 22.0834C24.2157 21.4667 24.4421 20.7417 24.4421 20C24.4421 19.0054 24.0355 18.0516 23.3117 17.3483C22.588 16.6451 21.6064 16.25 20.5829 16.25ZM20.5829 22.5C20.074 22.5 19.5766 22.3534 19.1535 22.0787C18.7304 21.804 18.4006 21.4135 18.2059 20.9567C18.0112 20.4999 17.9602 19.9972 18.0595 19.5123C18.1588 19.0273 18.4038 18.5819 18.7636 18.2322C19.1234 17.8826 19.5818 17.6445 20.0809 17.548C20.58 17.4516 21.0973 17.5011 21.5674 17.6903C22.0376 17.8795 22.4394 18.2 22.7221 18.6111C23.0048 19.0222 23.1557 19.5055 23.1557 20C23.1557 20.663 22.8846 21.2989 22.4021 21.7678C21.9196 22.2366 21.2652 22.5 20.5829 22.5Z"
-                                        fill="#4F8FF0" />
-                                </svg>
+                                    <svg class="materials__icon" width="42" height="40" viewBox="0 0 42 40" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <rect width="41.165" height="40" fill="white" />
+                                        <path
+                                            d="M30.1923 19.7875C29.4358 17.886 28.1225 16.2416 26.4146 15.0576C24.7068 13.8735 22.6794 13.2016 20.5828 13.125C18.4863 13.2016 16.4589 13.8735 14.751 15.0576C13.0432 16.2416 11.7299 17.886 10.9734 19.7875C10.9223 19.9248 10.9223 20.0752 10.9734 20.2125C11.7299 22.114 13.0432 23.7584 14.751 24.9424C16.4589 26.1265 18.4863 26.7984 20.5828 26.875C22.6794 26.7984 24.7068 26.1265 26.4146 24.9424C28.1225 23.7584 29.4358 22.114 30.1923 20.2125C30.2434 20.0752 30.2434 19.9248 30.1923 19.7875ZM20.5828 25.625C17.1739 25.625 13.5719 23.1687 12.2662 20C13.5719 16.8312 17.1739 14.375 20.5828 14.375C23.9918 14.375 27.5938 16.8312 28.8995 20C27.5938 23.1687 23.9918 25.625 20.5828 25.625Z"
+                                            fill="#4F8FF0" />
+                                        <path
+                                            d="M20.5829 16.25C19.8196 16.25 19.0734 16.4699 18.4388 16.882C17.8041 17.294 17.3095 17.8797 17.0174 18.5649C16.7253 19.2502 16.6489 20.0042 16.7978 20.7316C16.9467 21.459 17.3143 22.1272 17.854 22.6517C18.3937 23.1761 19.0813 23.5333 19.83 23.6779C20.5786 23.8226 21.3545 23.7484 22.0597 23.4645C22.7649 23.1807 23.3676 22.7001 23.7917 22.0834C24.2157 21.4667 24.4421 20.7417 24.4421 20C24.4421 19.0054 24.0355 18.0516 23.3117 17.3483C22.588 16.6451 21.6064 16.25 20.5829 16.25ZM20.5829 22.5C20.074 22.5 19.5766 22.3534 19.1535 22.0787C18.7304 21.804 18.4006 21.4135 18.2059 20.9567C18.0112 20.4999 17.9602 19.9972 18.0595 19.5123C18.1588 19.0273 18.4038 18.5819 18.7636 18.2322C19.1234 17.8826 19.5818 17.6445 20.0809 17.548C20.58 17.4516 21.0973 17.5011 21.5674 17.6903C22.0376 17.8795 22.4394 18.2 22.7221 18.6111C23.0048 19.0222 23.1557 19.5055 23.1557 20C23.1557 20.663 22.8846 21.2989 22.4021 21.7678C21.9196 22.2366 21.2652 22.5 20.5829 22.5Z"
+                                            fill="#4F8FF0" />
+                                    </svg>
 
+                                </div>
                             </div>
-                        </div>
 
-                        <h3 class="materials__item-title">
-                            Сплочённость команды профессионалов продолжает удивлять
-                        </h3>
-                        <time class="materials__date" datetime="2023-02-02">02 фев. 2023 г.</time>
-                        <p class="materials__text">
-                            Современные технологии достигли такого уровня, что курс на социально-ориентированный
-                            национальный проект способствует повышению качества соответствующих условий активизации.
-                        </p>
+                            <h3 class="materials__item-title">
+                                Сплочённость команды профессионалов продолжает удивлять
+                            </h3>
+                            <time class="materials__date" datetime="2023-02-02">02 фев. 2023 г.</time>
+                            <p class="materials__text">
+                                Современные технологии достигли такого уровня, что курс на социально-ориентированный
+                                национальный проект способствует повышению качества соответствующих условий активизации.
+                            </p>
 
 
-                    </li>
-                </ul>
+                        </li>
+                    </ul>
+                </div>
+
                 <button class="materials__btn">все новости</button>
             </div>
         </section>
@@ -1014,11 +1107,11 @@
 
                 <div class="footer__box">
                     <div class="footer__box-person">
-                        
+
                         <img class="footer__box-img" src="images/footer/footer-img.jpg" alt="Миронов Александр">
-                       <div class="footer__box-info">
-                        <h3 class="footer__box-title">Миронов Александр</h3>
-                        <p class="footer__box-subtitle">Ведущий юрист</p>
+                        <div class="footer__box-info">
+                            <h3 class="footer__box-title">Миронов Александр</h3>
+                            <p class="footer__box-subtitle">Ведущий юрист</p>
                         </div>
                     </div>
                     <p class="footer__box-text">
@@ -1043,6 +1136,9 @@
             </div>
         </div>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

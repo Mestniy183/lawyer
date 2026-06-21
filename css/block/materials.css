@@ -1,6 +1,4 @@
-.materials {
-    padding: 80px 0;
-}
+
 
 .materials__title {
     margin-bottom: 24px;
@@ -26,11 +24,10 @@
 .materials__items {
     display: flex;
     margin-bottom: 80px;
-    gap: 24px;
 }
 
 .materials__item {
-    flex: 1;
+  max-width: 424px;
 }
 
 .materials__img {

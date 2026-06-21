@@ -6,7 +6,7 @@ html {
 *,
 *::before,
 *::after {
-    box-sizing: inherit;
+    box-sizing: border-box;
 }
 
 a {
@@ -69,7 +69,7 @@ button {
 
 .section-title {
     font-weight: 800;
-    font-size: 28px;
+    font-size: clamp(1.25rem, 1.0357rem + 0.5952vw, 1.75rem);
     line-height: 150%;
     text-transform: uppercase;
     color: #222;
@@ -86,4 +86,19 @@ button {
     width: 50px;
     height: 3px;
     background: #4f8ff0;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.section-offset {
+    padding: clamp(2.5rem, 1.4286rem + 2.9762vw, 5rem) 0;
+}
+
+@media(max-width: 768px) {
+    .container {
+        padding: 0 28px;
+    }
 }

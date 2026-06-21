@@ -5,6 +5,7 @@
 }
 
 .footer__header {
+    gap: 50px;
     padding-bottom: 48px;
     border-bottom: 1px solid #8c8c8c;
     display: flex;
@@ -77,7 +78,7 @@
 
 .footer__item-address, .footer__item-link {
     font-weight: 700;
-    font-size: 16px;
+    font-size: clamp(0.875rem, 0.8431rem + 0.1307vw, 1rem);
     line-height: 150%;
     color: #fff;
 }
@@ -171,6 +172,32 @@
     font-size: 14px;
     line-height: 120%;
     color: #fff;
+}
+
+@media(max-width:1200px) {
+    .footer__list {
+        display: none;
+    }
+}
+
+@media(max-width:768px) {
+    .footer__header-text {
+        display: none;
+    }
+
+    .footer__wrapper {
+        gap: 26px;
+    }
+
+    .footer__item-icon svg {
+        width: 45px;
+        height: 45px;
+    }
+
+    .footer__box {
+        max-width: 324px;
+        
+    }
 }
 
 
