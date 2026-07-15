@@ -53,3 +53,12 @@
     padding: 16px 24px;
     background: #4f8ff0;
 }
+
+@media(max-width: 576px) {
+.hero__title {
+    white-space: nowrap;
+}
+.hero__text {
+    line-height: 150%;
+}
+}

@@ -11,7 +11,7 @@
     max-width: 920px;
     display: block;
     margin: 0 auto;
-    margin-bottom: 48px;
+    margin-bottom: clamp(2.125rem, 1.902rem + 0.915vw, 3rem);
     text-align: center;
 }
 
@@ -24,6 +24,7 @@
     background: #fff;
     position: relative;
     max-width: 312px;
+    height: auto;
 }
 
 
@@ -116,5 +117,20 @@
     text-transform: lowercase;
     text-align: center;
     color: #222;
+}
+
+@media(max-width: 576px) {
+    .legals__text {
+        font-size: 14px;
+        line-height: 120%;
+    }
+
+    .legals__title {
+        margin-bottom: 16px;
+    }
+
+     .legals__item-border {
+        display: none;
+     }
 }
 

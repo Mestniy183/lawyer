@@ -12,6 +12,7 @@
 
 .info__title {
     align-items: flex-start;
+    text-align: left;
 }
 
 .info__title--blue {
@@ -73,4 +74,25 @@ color: #222;
     .info__box-left {
         max-width: none;
     }
+}
+
+@media(max-width: 576px) {
+    .info__box-left {
+        width: 100%;
+    }
+
+    .info__buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .info__text:last-of-type {
+        margin-bottom: 38px;
+    }
+
+    .info__text {
+        letter-spacing: -0.2px;
+    }
+
+    
 }

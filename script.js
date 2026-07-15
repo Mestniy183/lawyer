@@ -1,10 +1,10 @@
 const legalsSlider = new Swiper('.legals-swiper', {
     slidesPerView: 4,
     spaceBetween: 24,
-    autoHeight: true,
+    // autoHeight: true,
     breakpoints: {
         320: {
-            slidesPerView: 1.15,
+            slidesPerView: 1.35,
         },
         900: {
             slidesPerView: 2.5,
@@ -46,7 +46,7 @@ const materialsSlider = new Swiper('.materials-swiper', {
     autoHeight: true,
     breakpoints: {
         320: {
-            slidesPerView: 1.25,
+            slidesPerView: 1.33,
         },
         900: {
             slidesPerView: 2.15,
@@ -58,7 +58,7 @@ const materialsSlider = new Swiper('.materials-swiper', {
 })
 if(window.innerWidth <= 576) {
     const servicesSlider = new Swiper('.services-swiper', {
-        slidesPerView: 1.4,
+        slidesPerView: 1.3,
         spaceBetween: 24,
         autoHeight: true,
     })
